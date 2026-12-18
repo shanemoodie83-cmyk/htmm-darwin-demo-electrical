@@ -1,0 +1,7 @@
+# QA artefacts — not part of the deployable site
+qa/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
